@@ -1,0 +1,77 @@
+.content{
+    display: flex;
+    justify-content: space-around;
+ }
+ #contentInput{
+  width: 200px;
+  height: 30px;
+  margin-top: 20px;
+ }
+ .HomeInput{
+display: flex;
+justify-content: center;
+margin-top: -48px;
+margin-left: 400px;
+color: rgb(99, 98, 98);
+ }
+ .rh{
+    border: 0.7px solid rgb(195, 195, 195) ;
+ }
+
+img {
+    width: 170px;
+    border-radius: 7%;
+}
+#prod {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 27px;
+}
+.card {
+    border-radius: 7%;
+    border: 2px solid gray;
+    padding: 17px;
+}
+
+.korzina {
+    background-color: rgb(201, 247, 108);
+    border: none;
+    border-radius: 7%;
+    width: 170px;
+    height: 47px;
+    color: white;
+    font-size: 27px;
+    cursor: pointer;
+    transition: 0.4s;
+}
+.korzina:hover{
+    transform: scale(1.07);
+}
+.buy {
+    background-color: rgb(201, 247, 108);
+    border: none;
+    border-radius: 7%;
+    width: 170px;
+    height: 47px;
+    color: white;
+    font-size: 27px;
+    cursor: pointer;
+    transition: 0.4s;
+}
+.buy:hover{
+    transform: scale(1.07);
+}
+.next {
+    text-decoration: none;
+    color: gray;
+    background-color: rgb(191, 233, 233);
+    padding: 17px 47px;
+    margin-left: 700px;
+}
+.container {
+    margin: 0 auto;
+}
+.logo {
+    margin-left: 0px;
+}
+
